@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Уязвимое TODO-приложение</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="app-title">Уязвимое TODO-приложение</h1>
+
+    <div class="task-input-section">
+      <label class="task-input-label" for="taskInput">Новая задача</label>
+      <div class="task-input-row">
+        <input
+          id="taskInput"
+          class="task-input"
+          type="text"
+          maxlength="250"
+          placeholder="Введите текст задачи и нажмите Enter или кнопку &quot;Добавить&quot;"
+        >
+        <button id="addTaskButton" class="primary-button">Добавить</button>
+      </div>
+      <div class="task-input-hint">
+        Максимальная длина текста — 250 символов. Esc — очистить поле, Enter — добавить.
+      </div>
+    </div>
+
+    <div class="controls-row">
+      <label class="select-all-label">
+        <input type="checkbox" id="selectAllCheckbox">
+        Отметить все как выполненные / невыполненные
+      </label>
+      <button id="deleteCompletedButton" class="danger-button">
+        Удалить все выполненные
+      </button>
+    </div>
+
+    <div class="tabs-row">
+      <button class="tab-button active" data-filter="all" id="tabAll">
+        Все (<span id="countAll">0</span>)
+      </button>
+      <button class="tab-button" data-filter="active" id="tabActive">
+        Активные (<span id="countActive">0</span>)
+      </button>
+      <button class="tab-button" data-filter="completed" id="tabCompleted">
+        Завершенные (<span id="countCompleted">0</span>)
+      </button>
+    </div>
+
+    <div id="tasksContainer" class="tasks-container">
+      <!-- Список задач будет рендериться здесь через innerHTML -->
+    </div>
+
+    <div class="pagination-row">
+      <button id="prevPageButton" class="secondary-button">Назад</button>
+      <span class="pagination-info">
+        Страница <span id="currentPage">1</span> из <span id="totalPages">1</span>
+      </span>
+      <button id="nextPageButton" class="secondary-button">Вперед</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

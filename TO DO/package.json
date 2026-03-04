@@ -1,0 +1,16 @@
+{
+  "name": "vulnerable-todo-app",
+  "version": "1.0.0",
+  "description": "Уязвимое TODO-приложение для изучения безопасности веб-приложений",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
+
